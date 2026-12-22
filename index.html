@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Генератор рассадки</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Генератор рассадки класса</h1>
+
+      <div class="card">
+        <label>Список учеников (Имя Зрение Пол С_кем_нельзя):</label>
+        <textarea id="students" rows="8">
+Саша да м Катя
+Катя да ж Саша
+Миша да м нет
+Даша да ж нет
+Максим нет м Егор
+Егор нет м Максим</textarea
+        >
+
+        <div class="inputs-row">
+          <div>
+            <label>Количество рядов в кабинете:</label>
+            <input type="number" id="rows-count" value="3" min="1" max="10" />
+          </div>
+        </div>
+
+        <div id="rows-settings-box" style="margin-bottom: 20px"></div>
+
+        <div style="display: flex; gap: 15px; flex-wrap: wrap">
+          <button type="button" id="btn-gen" style="flex: 1; min-width: 240px">
+            Сделать таблицу рассадки
+          </button>
+          <button
+            type="button"
+            id="btn-change-room"
+            style="
+              flex: 1;
+              min-width: 240px;
+              background-color: #2563eb;
+              border-bottom: 4px solid #1e40af;
+            "
+          >
+            Изменить класс
+          </button>
+        </div>
+      </div>
+
+      <div id="result-box" class="table-box" style="display: none">
+        <div class="board-banner">ДОСКА</div>
+        <table id="seating-table"></table>
+        <button type="button" id="btn-download" class="download-btn">
+          Скачать рассадку для печати
+        </button>
+      </div>
+    </div>
+
+    <script src="rooms.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
